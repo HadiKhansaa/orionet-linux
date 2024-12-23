@@ -84,7 +84,8 @@ The application can auto-detect the format of the input graph based on the suffi
 + `.gr` The galois graph file from [Galois](https://github.com/IntelligentSoftwareSystems/Galois). 
 ### Coordinate Formats
 The application supports Problem Based Benchmark Suite geometry file format for coordinates in any dimension. 
-+ `.pbbs` [PBBS](https://www.cs.cmu.edu/~pbbs/benchmarks/geometryIO.html)
++ `.pbbs` The geometry file format from [PBBS](https://www.cs.cmu.edu/~pbbs/benchmarks/geometryIO.html).
+
 By default the application will use euclidean distance. To use spherical coordinates, compile using
 ```shell
 make astar -DOSM=1
